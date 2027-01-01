@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Deprecated repository.** This project is no longer maintained.
+
 # Lestang PDF Editor
 
 Offline document scanner and PDF editor: scan, straighten, enhance, OCR
